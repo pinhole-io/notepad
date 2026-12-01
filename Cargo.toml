@@ -31,7 +31,7 @@ license.workspace = true
 description = "Session working memory for agent runs"
 repository = "https://github.com/pinhole-io/notepad"
 readme = "README.md"
-rust-version = "1.88"
+rust-version = "1.100"
 
 [features]
 default = []
@@ -63,3 +63,5 @@ wiremock = "0.6"
 [[example]]
 name = "notepad_demo"
 path = "examples/notepad_demo.rs"
+
+[lints]
